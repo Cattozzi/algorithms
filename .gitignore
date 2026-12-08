@@ -1,0 +1,19 @@
+# IDEs
+.idea/
+.vscode/
+
+# Build
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+
+# System files
+.DS_Store
+Thumbs.db 
